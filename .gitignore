@@ -1,0 +1,12 @@
+multiline-ultra-report/
+__pycache__/
+*.pyc
+.venv/
+.venv16/
+.runtime/
+Google_AI_Ultra.zip
+
+# File ghi nhận môi trường cục bộ do 01_Kiem_Tra_Va_Sua_Moi_Truong.bat tự tạo (chứa đường dẫn tuyệt đối tới adb)
+_env.local.bat
+_selftest_*.bat
+_t.bat
