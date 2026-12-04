@@ -15,6 +15,13 @@ FRIDA_PROCESS = None
 
 ADB_CANDIDATES = [
     os.environ.get("ADB_PATH", ""),
+    os.path.expandvars(r"%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe"),
+    r"E:\MuMu\MuMuPlayer\nx_main\adb.exe",
+    r"E:\MuMu\MuMuPlayer\nx_device\15.0\shell\adb.exe",
+    r"E:\MuMu\MuMuPlayer\nx_device\12.0\shell\adb.exe",
+    r"C:\Program Files\Netease\MuMuPlayer\nx_main\adb.exe",
+    r"C:\Program Files\Netease\MuMuPlayer\nx_device\15.0\shell\adb.exe",
+    r"C:\Program Files\Netease\MuMuPlayer\nx_device\12.0\shell\adb.exe",
     r"C:\Program Files\Netease\MuMuPlayer-12.0\shell\adb.exe",
     r"C:\Program Files\Netease\MuMuPlayerGlobal-12.0\shell\adb.exe",
     r"C:\Program Files\Netease\MuMu\emulator\nemu\vmonitor\bin\adb_server.exe",
